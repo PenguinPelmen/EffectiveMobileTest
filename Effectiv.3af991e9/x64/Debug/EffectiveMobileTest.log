@@ -1,0 +1,4 @@
+﻿  EffectiveMobileTest.cpp
+E:\LessonsCpp\EffectiveMobileTest\EffectiveMobileTest\EffectiveMobileTest.cpp(121,24): warning C4267: return: преобразование из "size_t" в "int"; возможна потеря данных
+E:\LessonsCpp\EffectiveMobileTest\EffectiveMobileTest\EffectiveMobileTest.cpp(125,26): warning C4267: return: преобразование из "size_t" в "int"; возможна потеря данных
+  EffectiveMobileTest.vcxproj -> E:\LessonsCpp\EffectiveMobileTest\EffectiveMobileTest\x64\Debug\EffectiveMobileTest.exe
